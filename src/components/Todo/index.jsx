@@ -1,7 +1,7 @@
 import { Row, Tag, Checkbox } from 'antd';
 import { useState } from 'react';
 import { useDispatch } from 'react-redux';
-import todosSlice from '../TodoList/todosSlice';
+import todosSlice from '../TodoList/TodosSlice';
 
 const priorityColorMapping = {
   High: 'red',
