@@ -1,6 +1,6 @@
 import { createSlice } from "@reduxjs/toolkit";
 
-export default createSlice({
+const todosSlice =  createSlice({
     name: 'todoList',
     initialState: [
         {id: 1, name: 'Learn Redux Core', completed: true, priority: 'Low'},
@@ -26,3 +26,5 @@ export default createSlice({
     }
 
 })
+
+export default todosSlice

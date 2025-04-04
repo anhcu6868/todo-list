@@ -1,7 +1,7 @@
 import { Col, Row, Input, Button, Select, Tag, Space } from 'antd'
 import Todo from '../Todo'
 import {useDispatch, useSelector} from 'react-redux'
-import todosSlice from './todosSlice'
+import todosSlice from './TodosSlice'
 import { useState } from 'react'
 import {v4 as uuidv4} from 'uuid'
 import { todosRemaningSelector } from '../../redux/selectors'
